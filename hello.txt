@@ -1,1 +1,3 @@
-hiii welcome to git
+Hello Git
+Learning Git
+Learning GitHub
